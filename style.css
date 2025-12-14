@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    background-color: black;
+    overflow: hidden;
+}
+
+nav {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 10vh;
+}
+
+nav .nav-container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: white;
+}
+
+.nav-container .logo h1 {
+    font-size: 2.6rem;
+}
+
+.nav-container .links a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-size: 1.3rem;
+    position: relative;
+    padding: 0 3px;
+    font-weight: 600;
+    transform: 0.3s linear;
+}
+
+.links a::before {
+    content: "";
+    position: absolute;
+    bottom: -4px;
+    height: 3px;
+    width: 100%;
+    background-color: #fca61f;
+    scale: 0;
+    transition: 0.3s linear;
+}
+
+.links a:hover,
+.links a:hover::before {
+    color: #fca61f;
+    font-weight: 700;
+    scale: 1;
+}
+
+section {
+    width: 100%;
+    height: 100%;
+}
+
+section .content {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.content .main-content {
+    width: 40%;
+    color: white;
+    position: relative;
+    left: 100px;
+}
+
+.main-content h3 {
+    color: #fca61f;
+    margin: 10px 5px;
+    font-size: 1rem;
+    letter-spacing: 6px;
+    word-spacing: 5px;
+}
+
+.main-content h1,
+.main-content span {
+    font-size: 4rem;
+    font-weight: 700;
+}
+
+.main-content span {
+    color: #fca61f;
+}
+
+.main-content hr {
+    width: 55%;
+    height: 5px;
+    border-radius: 20px;
+    background-color: #fca61f;
+    border: none;
+    margin: 25px 0;
+}
+
+.main-content p {
+    display: flex;
+    font-size: 1.3rem;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.main-content i {
+    color: #fca61f;
+    margin: 0 10px;
+}
+
+.main-content button {
+    margin: 40px;
+    background-color: #fca61f;
+    width: 200px;
+    border-radius: 10px;
+    border: none;
+    height: 50px;
+    color: white;
+    font-size: 1.3rem;
+    cursor: pointer;
+}
+
+.main-content button:hover{
+    scale: 1.2;
+}
+
+
+.image img {
+    width: 100%;
+}
+
+
+
+
